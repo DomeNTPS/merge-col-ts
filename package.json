@@ -1,0 +1,16 @@
+{
+  "name": "merge-sort-ts",
+  "version": "1.0.0",
+  "description": "Merge three sorted arrays into one ascending sorted array",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0",
+    "@vitest/coverage-v8": "^1.6.0"
+  }
+}
